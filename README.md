@@ -1,7 +1,4 @@
-# NAIPS 설치 파일
-
-NAIPS(Novel AI Prompt Studio)의 설치 파일과 자동 업데이트 파일을 올려 두는 곳이에요. 코드는 여기 없어요.
-
+NAIPS(Novel AI Prompt Studio)
 - **처음 설치할 때:** 오른쪽 **Releases**에서 맨 위 판을 열고 `NAIPS-Setup-버전.exe`를 받아 실행하세요.
   - "Windows의 PC 보호" 창이 뜨면 **[추가 정보] → [실행]**을 누르세요.
 - **이미 설치했다면:** 따로 받을 필요 없어요. NAIPS가 켜질 때 새 버전이 나왔는지 알려 주고, 누르면 알아서 받아서 설치해요.
