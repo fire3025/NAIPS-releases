@@ -1,6 +1,1 @@
-NAIPS(Novel AI Prompt Studio)
-- **처음 설치할 때:** 오른쪽 **Releases**에서 맨 위 판을 열고 `NAIPS-Setup-버전.exe`를 받아 실행하세요.
-  - "Windows의 PC 보호" 창이 뜨면 **[추가 정보] → [실행]**을 누르세요.
-- **이미 설치했다면:** 따로 받을 필요 없어요. NAIPS가 켜질 때 새 버전이 나왔는지 알려 주고, 누르면 알아서 받아서 설치해요.
-- 업데이트해도 히스토리, 씬, 캐릭터, 프리셋, 토큰, 저장한 사진은 그대로 남아요.
-- `latest.json`은 NAIPS가 새 버전을 확인할 때 읽는 파일이에요. 서명이 들어 있어서 내용이나 설치 파일이 바뀌면 NAIPS가 받지 않아요.
+# NAIPS(Novel AI Prompt Studio)
